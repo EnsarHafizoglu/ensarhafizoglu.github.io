@@ -41,7 +41,7 @@ Hesabını istediğin zaman Profil → "Hesabımı sil" ile kapatabilirsin. Bu k
 
 ## Değişiklikler
 
-Bu koşulları güncelleyebiliriz. Esaslı bir değişiklik olursa uygulamada duyurur ve yeniden onayını isteriz. Güncel metin her zaman uygulamada ve https://ensarhafizoglu.github.io/wordup_daily/kullanim_kosullari.html adresinde bulunur.
+Bu koşulları güncelleyebiliriz. Esaslı bir değişiklik olursa uygulamada duyurur ve yeniden onayını isteriz. Güncel metin her zaman uygulamada ve https://ensarhafizoglu.github.io/wordrive/kullanim_kosullari.html adresinde bulunur.
 
 ## Uygulanacak hukuk
 
