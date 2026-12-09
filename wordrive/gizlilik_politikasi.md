@@ -44,7 +44,7 @@ Wordrive'da Google'ın reklam hizmeti AdMob ile reklam gösterilir: öğrenme d�
 
 ## Nerede saklanıyor ve yurt dışına aktarım
 
-Sunucu tarafındaki veriler, barındırma hizmeti sağlayıcımız Supabase'in Almanya'daki (Frankfurt) veri merkezinde, şifreli bağlantıyla saklanır. Google ya da Apple ile girişte kimlik doğrulaması bu şirketlerin sunucularında (ABD dahil) yapılır. Reklam gösterimi için Google'ın aldığı veriler Google'ın sunucularında (ABD dahil) işlenir. Bu aktarımlar KVKK m.9 kapsamında, Kurul'un ilan ettiği standart sözleşmeler ve gerekli güvenceler sağlanarak yapılır. Bazı veriler çevrimdışı çalışmak için telefonunda da tutulur.
+Sunucu tarafındaki veriler, barındırma hizmeti sağlayıcımız Supabase'in Almanya'daki (Frankfurt) veri merkezinde, şifreli bağlantıyla saklanır. Google ya da Apple ile girişte kimlik doğrulaması bu şirketlerin sunucularında (ABD dahil) yapılır. Reklam gösterimi için Google'ın aldığı veriler Google'ın sunucularında (ABD dahil) işlenir. Bu sağlayıcılarla, verilerin yalnızca hizmeti sunmak için ve uygun güvenlik önlemleriyle işlenmesini öngören veri işleme sözleşmeleri (Avrupa Birliği Standart Sözleşme Maddeleri dahil) kapsamında çalışılır. Bazı veriler çevrimdışı çalışmak için telefonunda da tutulur.
 
 ## Paylaşım
 
