@@ -31,8 +31,8 @@ Sesli tekrarda söylediğin cümle, telefonunun konuşma tanıma hizmetiyle metn
 Wordrive'da Google'ın reklam hizmeti AdMob ile reklam gösterilir: öğrenme dışı ekranların (Kelimeler, Geçmiş, Seri arkadaşları) altında banner ve bir çalışma oturumunu bitirip ekrandan çıkarken zaman zaman tam ekran reklam. Bir seri arkadaşını aynı gün tekrar dürtmek ya da ekstra pratik turu açmak istersen, yalnızca sen seçtiğinde kısa bir ödüllü reklam izlenir. Kelime kartlarında, testlerde ve diyaloglarda reklam çıkmaz.
 • Reklam gösterilirken uygulamadaki Google Mobile Ads yazılımı telefonundan şu verileri alıp Google'a gönderir: reklam kimliği (Android reklam kimliği; iPhone'da yalnızca izin verirsen IDFA) ve uygulama grubu kimliği, IP adresi ve buna dayanan yaklaşık konum, cihaz ve uygulama bilgileri, reklamlarla etkileşimin (gösterim, dokunma, video izleme) ve çökme ve performans bilgileri.
 • Bu veriler Wordrive sunucularına gelmez ve bizde saklanmaz. Google bunları kendi veri sorumluluğunda ve kendi gizlilik kurallarına göre işler: https://policies.google.com/technologies/partner-sites
-• Kişiselleştirilmiş reklam: Uygulamayı ilk açtığında gösterilen onay ekranındaki isteğe bağlı "Kişiselleştirilmiş reklamlar" seçeneğini açarsan Google, reklamları ilgi alanlarına göre seçebilir. iPhone'da ayrıca Apple'ın "izleme" izni sorulur. Bu seçenek varsayılan olarak kapalıdır; açmazsan yalnızca kişiselleştirilmemiş reklamlar gösterilir ve uygulamanın bütün özellikleri aynı şekilde çalışır.
-• Tercihini istediğin zaman Profil → Reklam tercihleri bölümünden değiştirebilirsin. Telefonunun ayarlarından reklam kimliğini sıfırlayabilir ya da silebilirsin (Android: Ayarlar → Gizlilik → Reklamlar; iPhone: Ayarlar → Gizlilik ve Güvenlik → İzleme).
+• Kişiselleştirilmiş reklam: Yalnızca izin verirsen Google, reklamları ilgi alanlarına göre seçebilir. Android'de bu izin, uygulamayı ilk açtığında gösterilen onay ekranındaki isteğe bağlı "Kişiselleştirilmiş reklamlar" seçeneğiyle alınır; seçenek varsayılan olarak kapalıdır. iPhone'da izin, Apple'ın "izleme" izni penceresiyle sorulur ve reklamlar ancak sen cevap verdikten sonra yüklenir. İzin vermezsen yalnızca kişiselleştirilmemiş reklamlar gösterilir ve uygulamanın bütün özellikleri aynı şekilde çalışır.
+• Tercihini istediğin zaman değiştirebilirsin: Android'de Profil → Reklam tercihleri bölümünden, iPhone'da Ayarlar → Gizlilik ve Güvenlik → İzleme bölümünden (Profil → Reklam tercihleri seni iPhone Ayarları'na götürür). Telefonunun ayarlarından reklam kimliğini sıfırlayabilir ya da silebilirsin (Android: Ayarlar → Gizlilik → Reklamlar; iPhone: Ayarlar → Gizlilik ve Güvenlik → İzleme).
 
 ## Bot doğrulaması
 
@@ -48,7 +48,7 @@ Botların toplu hesap açmasını önlemek için, kullanıcı adınla hesap aça
 • Hizmetin güvenliğini sağlamak ve kötüye kullanımı önlemek (hesap açma sınırları ve bot doğrulaması dahil): meşru menfaat (KVKK m.5/2-f).
 • Yasal yükümlülükleri yerine getirmek ve resmi taleplere cevap vermek: kanuni yükümlülük (KVKK m.5/2-ç).
 • Uygulamayı ücretsiz sunabilmek için kişiselleştirilmemiş reklam göstermek, reklam sıklığını sınırlamak, reklam dolandırıcılığını önlemek ve reklam sonuçlarını ölçmek: meşru menfaat (KVKK m.5/2-f).
-• Kişiselleştirilmiş reklam ve bunun için reklam kimliğinin işlenmesi: açık rıza (KVKK m.5/1). Onay ekranında verdiğin ya da sonradan değiştirdiğin tercih, tarihi ve metin sürümüyle birlikte kaydedilir. Rızanı istediğin zaman geri alabilirsin; geri alman o zamana kadar yapılan işlemeyi etkilemez.
+• Kişiselleştirilmiş reklam ve bunun için reklam kimliğinin işlenmesi: açık rıza (KVKK m.5/1). Onay ekranında ya da Apple'ın izin penceresinde verdiğin veya sonradan değiştirdiğin tercih, tarihi ve metin sürümüyle birlikte kaydedilir. Rızanı istediğin zaman geri alabilirsin; geri alman o zamana kadar yapılan işlemeyi etkilemez.
 Öğrenme verilerin (kelimelerin, cevapların, serin, arkadaşların) ve hesap bilgilerin reklam amacıyla kullanılmaz ve hakkında otomatik sistemlerle hukuki sonuç doğuran kararlar alınmaz.
 
 ## Nerede saklanıyor ve yurt dışına aktarım
@@ -77,4 +77,4 @@ Wordrive 13 yaşından küçük çocuklara yönelik değildir ve bilerek onlarda
 
 ## Değişiklikler
 
-Bu metin güncellenirse uygulama içinde duyurulur. Son güncelleme: 14 Aralık 2026 (hesap açarken bot doğrulaması eklendi). Metin sürümü: 2.1.
+Bu metin güncellenirse uygulama içinde duyurulur. Son güncelleme: 16 Aralık 2026 (iPhone'da reklam izni Apple'ın izin penceresiyle alınıyor). Metin sürümü: 2.2.
